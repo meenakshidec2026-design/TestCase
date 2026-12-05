@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="5" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-05T16:15:40 IST" name="Default suite" finished-at="2026-12-05T16:15:40 IST" duration-ms="108">
+    <groups>
+    </groups>
+    <test started-at="2026-12-05T16:15:40 IST" name="Default test" finished-at="2026-12-05T16:15:40 IST" duration-ms="108">
+      <class name="com.gitpackage.GitProgram">
+        <test-method signature="tc5()[pri:0, instance:com.gitpackage.GitProgram@6ef888f6]" started-at="2026-12-05T16:15:40 IST" name="tc5" finished-at="2026-12-05T16:15:40 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc5 -->
+      </class> <!-- com.gitpackage.GitProgram -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
