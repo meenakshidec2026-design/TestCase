@@ -39,7 +39,7 @@ public class GitProgram {
 	}
 
 		@Test
-	private void newMethod() {
-		System.out.println("new method in master");
+	private void newMethod2() {
+		System.out.println("new method in master2");
 	}
 }
