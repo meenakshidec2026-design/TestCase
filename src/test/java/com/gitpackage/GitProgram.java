@@ -37,4 +37,9 @@ public class GitProgram {
 	private void tc7() {
 		System.out.println("tc7");
 	}
+
+		@Test
+	private void newMethod() {
+		System.out.println("new method in master");
+	}
 }
