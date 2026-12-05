@@ -17,4 +17,14 @@ public class GitProgram {
 	private void tc3() {
 		System.out.println("tc3");
 	}
+	
+	@Test
+	private void tc4() {
+		System.out.println("tc4");
+	}
+	
+	@Test
+	private void tc5() {
+		System.out.println("tc5");
+	}
 }
